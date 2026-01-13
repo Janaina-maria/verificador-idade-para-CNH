@@ -19,7 +19,7 @@ Este projeto em Python realiza a verificação da idade do usuário para determi
 
 - Visual Studio Code (VS Code)
 
-##⚙️ Funcionamento
+## ⚙️ Funcionamento
 
 O programa solicita o nome e a idade do usuário. Em seguida, avalia a idade informada:
 
